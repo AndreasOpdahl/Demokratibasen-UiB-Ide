@@ -1,0 +1,4 @@
+,baseline,gemini,openai
+baseline,,0.304,0.161
+gemini,0.696,,0.399
+openai,0.839,0.601,
