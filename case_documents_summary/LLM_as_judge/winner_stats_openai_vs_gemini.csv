@@ -1,0 +1,6 @@
+kriterium,seiere_openai,seiere_gemini,uavgjort,openai_andel,gemini_andel
+koherens,171,101,28,0.629,0.371
+konsistens,137,81,82,0.628,0.372
+flyt,120,45,135,0.727,0.273
+relevans,160,129,11,0.554,0.446
+totalt,179,119,2,0.601,0.399

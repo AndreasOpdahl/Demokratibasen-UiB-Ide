@@ -1,0 +1,6 @@
+kriterium,seiere_baseline,seiere_gemini,uavgjort,baseline_andel,gemini_andel
+koherens,84,211,5,0.285,0.715
+konsistens,151,26,123,0.853,0.147
+flyt,89,40,171,0.690,0.310
+relevans,62,235,3,0.209,0.791
+totalt,91,208,1,0.304,0.696
