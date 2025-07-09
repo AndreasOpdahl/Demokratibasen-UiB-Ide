@@ -8,9 +8,7 @@ INPUT_PATH  = os.path.join(PROJECT_ROOT, "baseline", "baseline_case_documents.js
 OUTPUT_PATH = os.path.join(PROJECT_ROOT, "baseline", "baseline_case_documents_cleaned.jsonl")
 OUT_REMOVED = os.path.join(PROJECT_ROOT, "baseline", "baseline_case_documents_cleaned_discarded.jsonl")
 
-# ------------------------------------------------------------
-#  REGLER
-# ------------------------------------------------------------
+# ---------- REGLER ----------
 HEAD_TOKENS = (
     # topp-meta
     "arkiv", "arkivsaksnr", "arkivsaksnummer", "arkivkode",
@@ -41,9 +39,7 @@ TRIGGER_PAT = re.compile(r"(?i)\b\d*\s*hva saken gjelder\b")
 SPLIT_SENT  = re.compile(r"(?<=[.!?])\s+")
 MULTISPACE  = re.compile(r"\s+")
 
-# ------------------------------------------------------------
-#  RENS & LOGG
-# ------------------------------------------------------------
+# ---------- RENS OG LOGG ----------
 def clean_and_log(text: str):
     kept, removed = [], []
 
@@ -52,12 +48,12 @@ def clean_and_log(text: str):
         if not s:
             continue
 
-        # --- topp/bunn-meta ---
+        # topp/bunn-meta 
         if HEAD_PAT.match(s):
             removed.append(sent)
             continue
 
-        # --- signatur (ev. redder innhold etter «Hva saken gjelder») ---
+        # Signatur (ev. redder innhold etter «Hva saken gjelder»)
         if SIGN_PAT.match(s):
             m = TRIGGER_PAT.search(s)
             if m:                       # behold alt fra triggeren og utover
@@ -67,16 +63,13 @@ def clean_and_log(text: str):
                 removed.append(sent)
             continue
 
-        # --- ellers behold ---
         kept.append(sent)
 
     cleaned = " ".join(kept).strip()
     cleaned = MULTISPACE.sub(" ", cleaned)
     return cleaned, removed
 
-# ------------------------------------------------------------
-#  PRE-PROSESSERING
-# ------------------------------------------------------------
+# ---------- PRE-PROSESSERING ----------
 def preprocess(inp, out_clean, out_removed):
     with open(inp, encoding="utf-8") as fin, \
          open(out_clean,  "w", encoding="utf-8") as fout_c, \
@@ -95,6 +88,6 @@ def preprocess(inp, out_clean, out_removed):
                      "removed": gone},
                     ensure_ascii=False) + "\n")
 
-# ------------------------------------------------------------
+
 if __name__ == "__main__":
     preprocess(INPUT_PATH, OUTPUT_PATH, OUT_REMOVED)
