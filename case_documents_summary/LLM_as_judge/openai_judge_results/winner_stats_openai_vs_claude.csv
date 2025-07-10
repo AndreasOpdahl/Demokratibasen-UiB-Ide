@@ -1,0 +1,6 @@
+kriterium,seiere_openai,seiere_claude,uavgjort,openai_andel,claude_andel
+koherens,33,261,6,0.112,0.888
+konsistens,67,109,124,0.381,0.619
+flyt,24,91,185,0.209,0.791
+relevans,25,272,3,0.084,0.916
+totalt,38,261,1,0.127,0.873
