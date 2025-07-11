@@ -1,0 +1,6 @@
+kriterium,seiere_baseline,seiere_claude,uavgjort,baseline_andel,claude_andel
+koherens,196,104,0,0.653,0.347
+konsistens,196,44,60,0.817,0.183
+flyt,163,67,70,0.709,0.291
+relevans,86,192,22,0.309,0.691
+totalt,174,124,2,0.584,0.416

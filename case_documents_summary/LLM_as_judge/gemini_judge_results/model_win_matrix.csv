@@ -1,0 +1,5 @@
+,baseline,claude,gemini,openai
+baseline,,0.584,0.673,0.823
+claude,0.416,,0.690,0.670
+gemini,0.327,0.310,,0.498
+openai,0.177,0.330,0.502,
