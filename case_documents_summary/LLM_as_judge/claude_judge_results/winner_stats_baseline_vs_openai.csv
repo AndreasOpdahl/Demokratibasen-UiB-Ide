@@ -1,0 +1,6 @@
+kriterium,seiere_baseline,seiere_openai,uavgjort,baseline_andel,openai_andel
+koherens,192,105,3,0.646,0.354
+konsistens,205,70,25,0.745,0.255
+flyt,173,29,98,0.856,0.144
+relevans,185,111,4,0.625,0.375
+totalt,195,98,7,0.666,0.334
