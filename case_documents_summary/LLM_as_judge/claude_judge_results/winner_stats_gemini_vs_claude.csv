@@ -1,0 +1,6 @@
+kriterium,seiere_gemini,seiere_claude,uavgjort,gemini_andel,claude_andel
+koherens,46,249,5,0.156,0.844
+konsistens,110,145,45,0.431,0.569
+flyt,23,144,133,0.138,0.862
+relevans,50,240,10,0.172,0.828
+totalt,58,241,1,0.194,0.806
