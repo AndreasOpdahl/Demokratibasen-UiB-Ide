@@ -88,3 +88,8 @@ model_fine_tuning_olivia/FINETUNING_MONITORING_EVALUATION_LOGIC.md
 
 bahareh/
 checkpoint_selection/Data/
+
+# Bulk files: on the NREC archive, pinned by BULK_MANIFEST.txt (keep in step with bulk_files.py)
+case_documents_summary/baseline/baseline_case_documents.jsonl
+case_documents_summary/cleaning_preprocessing/baseline_case_documents_cleaned.jsonl
+.bulk_stage/

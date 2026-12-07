@@ -18,6 +18,10 @@ There's no shared entry point or build system — treat each top-level folder as
 
 This is a solo-maintained repo (single author), not a team codebase.
 
+## No git LFS; large files are bulk
+
+This repo stopped using git LFS in December 2026. Data files up to about 10 MB are plain git. Larger ones are *bulk*: gitignored, stored on the NREC archive, and pinned by [BULK_MANIFEST.txt](BULK_MANIFEST.txt). [bulk_files.py](bulk_files.py) lists, verifies, pushes and pulls them. Don't add `filter=lfs` attributes or commit files over ~10 MB; add a pattern to `BULK_PATTERNS` and `.gitignore` instead.
+
 ## Core rules
 
 - Keep changes scoped and reviewable.

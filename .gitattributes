@@ -1,0 +1,2 @@
+# No git LFS since December 2026. Large files are bulk: they live on the NREC archive and are
+# pinned by BULK_MANIFEST.txt; see bulk_files.py. Everything in git is plain git.

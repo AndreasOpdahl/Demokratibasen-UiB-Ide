@@ -1,0 +1,5 @@
+# Bulk files of this repository: sha256, bytes, repo-relative path. Written by
+# bulk_files.py manifest; the bytes live on the NREC archive under
+# EvaluationDatasets/UiBIde/RepoBulk/objects/<sha256>/<basename>. `bulk_files.py pull` restores them, `verify` checks them.
+41323531688f6b0dfe4e340a00cb92e656dcda08e732f481274dc725327dd5e8	40235746	case_documents_summary/baseline/baseline_case_documents.jsonl
+01b4ef755abc1e7028a5a693e5d9fe0bbd3bb55d030f73004aacedf574dde91c	77467908	case_documents_summary/cleaning_preprocessing/baseline_case_documents_cleaned.jsonl
